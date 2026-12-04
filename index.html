@@ -1,0 +1,1061 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51暗黑网每日爆料_暗黑爆料档案_每日更新爆料合集</title>
+<meta name="description" content="51暗黑网每日爆料汇总每日网络暗黑爆料档案，涵盖黑产曝光、行业内幕、事件追踪与社区热议条目，提供条目看点、更新动态与消费判断依据，适合关注网络内幕的读者每日查阅。">
+<meta name="keywords" content="暗黑爆料档案,黑产曝光,行业内幕,事件追踪,爆料合集">
+<style>
+:root{
+  --bg:#0e1014;
+  --bg-soft:#151920;
+  --panel:#1a1f28;
+  --panel-2:#20262f;
+  --line:#2c333e;
+  --line-soft:#232a33;
+  --text:#e6e9ef;
+  --text-2:#a9b2c0;
+  --text-3:#7b8593;
+  --accent:#e0453a;
+  --accent-2:#ff7a5c;
+  --gold:#d8a94a;
+  --cyan:#4bb8c9;
+  --radius:10px;
+  --radius-sm:6px;
+  --shadow:0 6px 24px rgba(0,0,0,.45);
+  --font:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  --ann-h:38px;
+  --head-h:62px;
+  --offset:100px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--bg);color:var(--text);
+  font-family:var(--font);font-size:15px;line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{margin:0;font-weight:700;line-height:1.35}
+p{margin:0 0 10px}
+ul,ol{margin:0;padding:0;list-style:none}
+img{display:block;max-width:100%}
+[id]{scroll-margin-top:var(--offset)}
+::selection{background:var(--accent);color:#fff}
+
+/* 吸顶公告条 */
+.announce{
+  position:sticky;top:0;z-index:60;
+  background:linear-gradient(90deg,#8f231c,#c4342a 45%,#8f231c);
+  color:#ffe9e4;font-size:13px;height:var(--ann-h);
+  display:flex;align-items:center;overflow:hidden;
+  border-bottom:1px solid rgba(255,255,255,.12);
+}
+.announce .wrap{display:flex;align-items:center;gap:12px;width:100%}
+.announce .dot{
+  width:7px;height:7px;border-radius:50%;background:#ffd9a0;flex:none;
+  box-shadow:0 0 0 0 rgba(255,217,160,.7);animation:pulse 2.2s infinite;
+}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,217,160,.6)}70%{box-shadow:0 0 0 7px rgba(255,217,160,0)}100%{box-shadow:0 0 0 0 rgba(255,217,160,0)}}
+.announce .txt{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:1}
+.announce .txt b{color:#fff}
+.announce .go{flex:none;font-size:12px;border:1px solid rgba(255,255,255,.4);padding:2px 10px;border-radius:20px;transition:.2s}
+.announce .go:hover{background:rgba(255,255,255,.15)}
+
+/* 吸顶页头 */
+.site-head{
+  position:sticky;top:var(--ann-h);z-index:55;
+  background:rgba(14,16,20,.94);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+  height:var(--head-h);
+}
+.site-head .wrap{display:flex;align-items:center;gap:22px;height:100%}
+.wrap{max-width:1320px;margin:0 auto;padding:0 20px}
+.logo{display:flex;align-items:center;gap:9px;flex:none}
+.logo .mark{
+  width:32px;height:32px;border-radius:8px;flex:none;
+  background:linear-gradient(145deg,#c4342a,#5d1410);
+  display:grid;place-items:center;box-shadow:0 0 0 1px rgba(255,255,255,.08) inset;
+}
+.logo .mark svg{width:20px;height:20px}
+.logo .name{font-size:17px;font-weight:800;letter-spacing:.5px}
+.logo .name em{font-style:normal;color:var(--accent-2)}
+.head-nav{display:flex;gap:4px;flex:1;overflow:auto}
+.head-nav a{
+  font-size:13.5px;color:var(--text-2);padding:6px 11px;border-radius:var(--radius-sm);
+  white-space:nowrap;transition:.18s;
+}
+.head-nav a:hover{color:#fff;background:var(--panel-2)}
+.head-nav a.active{color:#fff;background:rgba(224,69,58,.22)}
+.head-tools{display:flex;align-items:center;gap:10px;flex:none}
+.search-box{position:relative}
+.search-box input{
+  width:190px;background:var(--panel);border:1px solid var(--line);color:var(--text);
+  padding:7px 12px 7px 30px;border-radius:20px;font-size:13px;font-family:inherit;outline:none;transition:.2s;
+}
+.search-box input:focus{border-color:var(--accent);width:220px}
+.search-box .ico{position:absolute;left:10px;top:50%;transform:translateY(-50%);opacity:.5}
+.btn-ghost{
+  font-size:13px;border:1px solid var(--line);padding:6px 14px;border-radius:20px;
+  color:var(--text-2);transition:.2s;white-space:nowrap;
+}
+.btn-ghost:hover{border-color:var(--accent);color:#fff}
+
+/* 首屏 */
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line);background:
+  radial-gradient(900px 420px at 82% -10%,rgba(224,69,58,.20),transparent 62%),
+  radial-gradient(700px 380px at 6% 110%,rgba(75,184,201,.12),transparent 60%),
+  var(--bg-soft);
+}
+.hero .wrap{position:relative;padding:52px 20px 46px;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:7px;font-size:12.5px;color:var(--accent-2);
+  border:1px solid rgba(224,69,58,.4);background:rgba(224,69,58,.10);
+  padding:4px 12px;border-radius:20px;margin-bottom:16px;letter-spacing:.4px;
+}
+.hero h1{font-size:40px;letter-spacing:1px;line-height:1.2;margin-bottom:16px}
+.hero h1 span{background:linear-gradient(92deg,var(--accent-2),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .lead{color:var(--text-2);font-size:15px;max-width:560px;margin-bottom:22px}
+.hero .lead b{color:var(--text);font-weight:600}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:26px}
+.btn-primary{
+  background:linear-gradient(135deg,var(--accent),#a92a20);color:#fff;
+  padding:10px 24px;border-radius:24px;font-size:14px;font-weight:600;
+  box-shadow:0 6px 18px rgba(224,69,58,.32);transition:.2s;
+}
+.btn-primary:hover{transform:translateY(-1px);box-shadow:0 9px 24px rgba(224,69,58,.45)}
+.btn-line{
+  border:1px solid var(--line);color:var(--text-2);padding:10px 22px;border-radius:24px;font-size:14px;transition:.2s;
+}
+.btn-line:hover{border-color:var(--cyan);color:var(--cyan)}
+.hero-stats{display:flex;gap:30px;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:22px;font-weight:800;color:var(--gold);letter-spacing:.5px}
+.hero-stats div span{font-size:12.5px;color:var(--text-3)}
+.hero-visual{position:relative;min-height:300px}
+.hero-visual .card-float{
+  position:absolute;background:var(--panel);border:1px solid var(--line);
+  border-radius:var(--radius);padding:12px 14px;box-shadow:var(--shadow);
+  display:flex;align-items:center;gap:11px;font-size:12.5px;
+  animation:float 6s ease-in-out infinite;
+}
+.hero-visual .card-float .thumb{width:42px;height:42px;border-radius:6px;flex:none;object-fit:cover}
+.hero-visual .card-float strong{display:block;font-size:13px;color:var(--text)}
+.hero-visual .card-float span{color:var(--text-3);font-size:11.5px}
+.f1{top:8px;left:0;animation-delay:0s}
+.f2{top:96px;right:0;animation-delay:1.2s}
+.f3{bottom:64px;left:16px;animation-delay:2.1s}
+.f4{bottom:0;right:22px;animation-delay:.6s}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+.hero-visual .ring{
+  position:absolute;inset:auto 50% 40% auto;width:250px;height:250px;border-radius:50%;
+  border:1px dashed rgba(216,169,74,.28);transform:translate(50%,50%);
+}
+.hero-visual .ring::after{
+  content:"";position:absolute;inset:34px;border-radius:50%;
+  background:radial-gradient(circle,rgba(224,69,58,.20),transparent 68%);
+}
+
+/* 布局：双栏标准 */
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 306px;gap:34px;padding:44px 0 20px;align-items:start}
+.main-col{min-width:0}
+.side-col{display:flex;flex-direction:column;gap:22px;position:sticky;top:var(--offset)}
+
+/* 通用板块 */
+.section{margin-bottom:46px}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:20px;border-bottom:1px solid var(--line);padding-bottom:12px}
+.sec-head h2{font-size:21px;letter-spacing:.4px;display:flex;align-items:center;gap:10px}
+.sec-head h2::before{content:"";width:4px;height:19px;border-radius:2px;background:linear-gradient(var(--accent),var(--accent-2))}
+.sec-head .sub{font-size:12.5px;color:var(--text-3);white-space:nowrap}
+.sec-head .more{font-size:12.5px;color:var(--text-3);transition:.2s}
+.sec-head .more:hover{color:var(--accent-2)}
+
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+
+/* 概览 */
+.overview{font-size:14.5px;color:var(--text-2);line-height:1.85}
+.overview p{margin-bottom:12px}
+.overview b{color:var(--text);font-weight:600}
+.overview .kw{color:var(--accent-2);font-weight:600}
+
+/* 精选卡片 */
+.card-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.22s;
+}
+.card:hover{border-color:rgba(224,69,58,.55);transform:translateY(-3px);box-shadow:var(--shadow)}
+.card .cover{position:relative;aspect-ratio:4/3;overflow:hidden;background:#0b0d10}
+.card .cover img{width:100%;height:100%;object-fit:cover;transition:.4s}
+.card:hover .cover img{transform:scale(1.05)}
+.card .type-tag{
+  position:absolute;top:9px;left:9px;font-size:11px;padding:2px 9px;border-radius:20px;
+  background:rgba(10,12,15,.78);color:var(--accent-2);border:1px solid rgba(224,69,58,.45);
+  backdrop-filter:blur(4px);
+}
+.card .body{padding:13px 14px 15px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card h3{font-size:15px;line-height:1.45}
+.card h3 a:hover{color:var(--accent-2)}
+.card .desc{font-size:12.8px;color:var(--text-2);line-height:1.65;flex:1;margin:0}
+.card .tags{display:flex;flex-wrap:wrap;gap:6px}
+.card .tags span{font-size:11px;color:var(--text-3);background:var(--panel-2);padding:1px 8px;border-radius:4px}
+.card .meta{display:flex;justify-content:space-between;font-size:11.5px;color:var(--text-3);border-top:1px solid var(--line-soft);padding-top:8px}
+.card .meta .hot{color:var(--gold)}
+
+/* 最新更新列表 */
+.update-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px}
+.update-item{
+  display:flex;gap:12px;padding:11px 0;border-bottom:1px dashed var(--line-soft);align-items:flex-start;
+}
+.update-item .no{
+  flex:none;width:24px;height:24px;border-radius:6px;background:var(--panel-2);
+  color:var(--text-3);font-size:12px;display:grid;place-items:center;margin-top:2px;font-weight:600;
+}
+.update-item:nth-child(-n+3) .no{background:rgba(224,69,58,.18);color:var(--accent-2)}
+.update-item .info{min-width:0}
+.update-item .info strong{font-size:13.8px;font-weight:600;display:block;margin-bottom:1px}
+.update-item .info strong a:hover{color:var(--accent-2)}
+.update-item .info p{font-size:12.5px;color:var(--text-3);margin:0;line-height:1.55}
+
+/* 分类入口 */
+.cat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.cat{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:14px 14px 13px;transition:.2s;display:block;
+}
+.cat:hover{border-color:var(--cyan);background:var(--panel-2)}
+.cat strong{display:block;font-size:14.5px;margin-bottom:3px}
+.cat span{font-size:11.8px;color:var(--text-3);display:block;line-height:1.5}
+.cat em{font-style:normal;font-size:11px;color:var(--gold);display:block;margin-top:7px}
+
+/* 深度解析 */
+.deep{font-size:14.5px;color:var(--text-2);line-height:1.9}
+.deep h3{font-size:16px;color:var(--text);margin:22px 0 9px;padding-left:12px;border-left:3px solid var(--accent);line-height:1.4}
+.deep h3:first-child{margin-top:0}
+.deep b{color:var(--text);font-weight:600}
+.deep ul{margin:8px 0 14px;display:flex;flex-direction:column;gap:7px}
+.deep ul li{padding-left:18px;position:relative;font-size:14px}
+.deep ul li::before{content:"";position:absolute;left:2px;top:10px;width:5px;height:5px;border-radius:50%;background:var(--accent-2)}
+
+/* 体验指南 步骤 */
+.steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;counter-reset:step}
+.step{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:16px 16px 16px 52px;position:relative;
+}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  position:absolute;left:15px;top:15px;font-size:17px;font-weight:800;color:var(--accent-2);
+  font-family:Georgia,serif;
+}
+.step strong{display:block;font-size:14px;margin-bottom:4px}
+.step p{font-size:12.8px;color:var(--text-3);margin:0;line-height:1.6}
+
+/* FAQ */
+.faq{display:flex;flex-direction:column;gap:9px}
+.faq details{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);overflow:hidden}
+.faq details[open]{border-color:rgba(224,69,58,.5)}
+.faq summary{
+  padding:13px 16px;font-size:14px;font-weight:600;cursor:pointer;list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:12px;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:18px;color:var(--accent-2);font-weight:400;transition:.2s;flex:none}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq summary:hover{background:var(--panel-2)}
+.faq .ans{padding:0 16px 15px;font-size:13.5px;color:var(--text-2);line-height:1.8}
+
+/* 评论 */
+.comments{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.comment{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:13px 14px;
+}
+.comment .who{display:flex;align-items:center;gap:8px;margin-bottom:7px}
+.comment .avatar{
+  width:26px;height:26px;border-radius:50%;flex:none;display:grid;place-items:center;
+  font-size:11.5px;font-weight:700;color:#fff;
+}
+.comment .who strong{font-size:12.8px}
+.comment .who time{font-size:11px;color:var(--text-3);margin-left:auto}
+.comment p{font-size:13px;color:var(--text-2);margin:0;line-height:1.65}
+
+/* 资讯 */
+.news-list{display:flex;flex-direction:column;gap:0}
+.news{
+  display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px;
+  padding:16px 0;border-bottom:1px solid var(--line-soft);
+}
+.news:first-child{padding-top:0}
+.news .pic{width:120px;height:80px;border-radius:var(--radius-sm);object-fit:cover;background:#0b0d10}
+.news h3{font-size:14.8px;margin-bottom:4px}
+.news h3 a:hover{color:var(--accent-2)}
+.news .date{font-size:11.5px;color:var(--gold);margin-bottom:4px;display:block;letter-spacing:.4px}
+.news p{font-size:12.8px;color:var(--text-3);margin:0;line-height:1.6}
+
+/* 相关推荐 */
+.rec-tags{display:flex;flex-wrap:wrap;gap:9px}
+.rec-tags a{
+  font-size:13px;padding:6px 14px;border-radius:20px;background:var(--panel);
+  border:1px solid var(--line);color:var(--text-2);transition:.2s;
+}
+.rec-tags a:hover{border-color:var(--accent-2);color:var(--accent-2);background:rgba(224,69,58,.08)}
+
+/* 榜单 */
+.rank-list{display:flex;flex-direction:column;gap:0}
+.rank{display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px dashed var(--line-soft)}
+.rank:last-child{border-bottom:none}
+.rank .idx{
+  width:22px;height:22px;border-radius:5px;flex:none;display:grid;place-items:center;
+  font-size:12px;font-weight:700;background:var(--panel-2);color:var(--text-3);
+}
+.rank:nth-child(1) .idx{background:linear-gradient(135deg,#e0453a,#8f231c);color:#fff}
+.rank:nth-child(2) .idx{background:linear-gradient(135deg,#d8a94a,#8f6a1c);color:#1a1408}
+.rank:nth-child(3) .idx{background:linear-gradient(135deg,#4bb8c9,#2a6d77);color:#06181a}
+.rank .txt{min-width:0;flex:1}
+.rank .txt strong{font-size:13.5px;font-weight:600;display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rank .txt span{font-size:11.5px;color:var(--text-3)}
+.rank .score{font-size:12.5px;color:var(--gold);font-weight:700;flex:none}
+
+/* 时间线 */
+.timeline{position:relative;padding-left:20px}
+.timeline::before{content:"";position:absolute;left:5px;top:6px;bottom:6px;width:1px;background:var(--line)}
+.tl-item{position:relative;padding-bottom:18px}
+.tl-item:last-child{padding-bottom:0}
+.tl-item::before{content:"";position:absolute;left:-18px;top:6px;width:9px;height:9px;border-radius:50%;background:var(--bg);border:2px solid var(--accent-2)}
+.tl-item time{font-size:11.5px;color:var(--gold);display:block;margin-bottom:2px}
+.tl-item strong{font-size:13.5px;display:block;margin-bottom:2px}
+.tl-item p{font-size:12.5px;color:var(--text-3);margin:0;line-height:1.6}
+
+/* 侧栏 */
+.side-card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:16px 16px 18px}
+.side-card h3{font-size:14.5px;margin-bottom:13px;display:flex;align-items:center;gap:8px}
+.side-card h3::before{content:"";width:3px;height:14px;background:var(--accent);border-radius:2px}
+.side-channels{display:flex;flex-direction:column;gap:2px}
+.side-channels a{
+  display:flex;justify-content:space-between;align-items:center;font-size:13px;
+  color:var(--text-2);padding:7px 9px;border-radius:var(--radius-sm);transition:.18s;
+}
+.side-channels a:hover{background:var(--panel-2);color:#fff}
+.side-channels a span{font-size:11px;color:var(--text-3)}
+.side-hot{display:flex;flex-direction:column;gap:8px}
+.side-hot a{display:flex;gap:9px;font-size:13px;color:var(--text-2);line-height:1.5}
+.side-hot a:hover{color:var(--accent-2)}
+.side-hot a i{font-style:normal;font-size:11px;color:var(--accent-2);font-weight:700;flex:none;width:14px}
+.side-note{font-size:12.3px;color:var(--text-3);line-height:1.75}
+.side-note b{color:var(--text-2)}
+
+/* 搜索结果提示 */
+.search-hint{
+  display:none;margin-bottom:18px;padding:11px 15px;border-radius:var(--radius-sm);
+  background:rgba(75,184,201,.10);border:1px solid rgba(75,184,201,.35);
+  font-size:13px;color:var(--cyan);
+}
+.search-hint.show{display:block}
+.search-hint.empty{background:rgba(224,69,58,.10);border-color:rgba(224,69,58,.4);color:var(--accent-2)}
+.is-hidden{display:none !important}
+
+/* 页尾 */
+.site-foot{border-top:1px solid var(--line);background:var(--bg-soft);margin-top:20px}
+.foot-top{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:34px;padding:40px 0 30px}
+.foot-brand .logo{margin-bottom:12px}
+.foot-brand p{font-size:12.8px;color:var(--text-3);line-height:1.8;max-width:320px}
+.foot-col h4{font-size:13px;color:var(--text);margin-bottom:12px}
+.foot-col a{display:block;font-size:12.8px;color:var(--text-3);padding:3px 0;transition:.18s}
+.foot-col a:hover{color:var(--accent-2)}
+.foot-bottom{border-top:1px solid var(--line-soft);padding:16px 0 26px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:12px;color:var(--text-3)}
+.foot-bottom .disc{max-width:640px;line-height:1.7}
+
+/* 焦点 */
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{
+  outline:2px solid var(--cyan);outline-offset:2px;
+}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .layout{grid-template-columns:1fr;gap:0}
+  .side-col{position:static;margin-top:10px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+  .hero .wrap{grid-template-columns:1fr;gap:26px;padding:40px 20px}
+  .hero-visual{min-height:220px;max-width:520px}
+  .card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cat-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .foot-top{grid-template-columns:1fr 1fr;gap:26px}
+  .head-nav{display:none}
+}
+@media (max-width:740px){
+  .wrap{padding:0 15px}
+  .hero h1{font-size:29px}
+  .hero .wrap{padding:32px 15px}
+  .hero-stats{gap:20px}
+  .hero-stats div strong{font-size:19px}
+  .hero-visual{display:none}
+  .card-grid{grid-template-columns:1fr}
+  .cat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .update-list{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .comments{grid-template-columns:1fr}
+  .side-col{grid-template-columns:1fr}
+  .news{grid-template-columns:88px minmax(0,1fr);gap:12px}
+  .news .pic{width:88px;height:62px}
+  .search-box input{width:130px}
+  .search-box input:focus{width:150px}
+  .foot-top{grid-template-columns:1fr}
+  .announce .go{display:none}
+  .sec-head h2{font-size:18px}
+  .sec-head .sub{display:none}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- 吸顶公告条 -->
+<div class="announce">
+  <div class="wrap">
+    <span class="dot" aria-hidden="true"></span>
+    <span class="txt"><b>12 月 3 日档案更新：</b>新增「跨境刷单资金链」等 9 条爆料，另有 3 条待核实条目转入公开区</span>
+    <a class="go" href="#updates">查看更新</a>
+  </div>
+</div>
+
+<!-- 吸顶页头 -->
+<header class="site-head">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="51暗黑网每日爆料首页">
+      <span class="mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none">
+          <path d="M12 2.6 4.2 6v5.4c0 4.7 3.2 8.3 7.8 10 4.6-1.7 7.8-5.3 7.8-10V6L12 2.6Z" stroke="#ffd9c9" stroke-width="1.4" stroke-linejoin="round"/>
+          <path d="M12 7.4v4.4M12 14.9v.2" stroke="#ffd9c9" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+      </span>
+      <span class="name">51暗黑网<em>每日爆料</em></span>
+    </a>
+    <nav class="head-nav" aria-label="主导航">
+      <a href="#overview">领域概览</a>
+      <a href="#picks" class="active">精选爆料</a>
+      <a href="#updates">最新更新</a>
+      <a href="#channels">分类频道</a>
+      <a href="#deep">深度解析</a>
+      <a href="#guide">查阅指南</a>
+      <a href="#faq">常见问答</a>
+      <a href="#comments">社区评论</a>
+      <a href="#news">相关资讯</a>
+    </nav>
+    <div class="head-tools">
+      <div class="search-box">
+        <span class="ico" aria-hidden="true">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#a9b2c0" stroke-width="2.2"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m20 20-4.6-4.6" stroke-linecap="round"/></svg>
+        </span>
+        <input id="siteSearch" type="search" placeholder="搜索爆料条目 / 分类" aria-label="搜索站内条目">
+      </div>
+      <a class="btn-ghost" href="#updates">今日档案</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div>
+        <span class="hero-tag">每日 08:30 更新 · 已收录 4,286 条档案</span>
+        <h1 id="hero-title"><span>51暗黑网每日爆料</span></h1>
+        <p class="lead">把散落在论坛、群聊与匿名投稿里的网络内幕，整理成可核对、可追踪、可比较的<b>爆料档案</b>。每条记录标注来源可信度、时间线与关联条目，帮助你在信息噪音里判断哪一条值得继续跟进。</p>
+        <div class="hero-actions">
+          <a class="btn-primary" href="#picks">浏览今日精选</a>
+          <a class="btn-line" href="#deep">了解评判维度</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>9</strong><span>今日新增条目</span></div>
+          <div><strong>1,127</strong><span>待核实线索</span></div>
+          <div><strong>86%</strong><span>已标注来源</span></div>
+          <div><strong>12</strong><span>持续追踪中</span></div>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="ring"></div>
+        <div class="card-float f1">
+          <img class="thumb" src="https://picsum.photos/seed/anhei-shuadan21/120/120" width="42" height="42" alt="跨境刷单资金链档案缩略图" loading="lazy">
+          <div><strong>跨境刷单资金链</strong><span>金融黑产 · 可信度 A</span></div>
+        </div>
+        <div class="card-float f2">
+          <img class="thumb" src="https://picsum.photos/seed/anhei-weiquan08/120/120" width="42" height="42" alt="维权群钓鱼事件档案缩略图" loading="lazy">
+          <div><strong>维权群钓鱼事件</strong><span>社交诈骗 · 追踪中</span></div>
+        </div>
+        <div class="card-float f3">
+          <img class="thumb" src="https://picsum.photos/seed/anhei-kaipin14/120/120" width="42" height="42" alt="开票中介灰产档案缩略图" loading="lazy">
+          <div><strong>开票中介灰产链</strong><span>税务灰产 · 待核实</span></div>
+        </div>
+        <div class="card-float f4">
+          <img class="thumb" src="https://picsum.photos/seed/anhei-shuju33/120/120" width="42" height="42" alt="数据贩子交易场档案缩略图" loading="lazy">
+          <div><strong>数据贩子交易场</strong><span>隐私泄露 · 可信度 B</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="layout">
+
+      <!-- 主内容 -->
+      <div class="main-col">
+
+        <div class="search-hint" id="searchHint" role="status" aria-live="polite"></div>
+
+        <!-- 1. 领域概览 -->
+        <section class="section" id="overview">
+          <div class="sec-head">
+            <h2>暗黑爆料领域概览</h2>
+            <span class="sub">先看清整体版图</span>
+          </div>
+          <div class="panel overview">
+            <p><b>暗黑爆料</b>指的是围绕网络灰产、黑产、行业内幕与公共事件背后链条展开的信息整理。它并不等同于猎奇传闻，真正有价值的条目通常具备三个特征：能指出具体环节、能给出可验证的时间点、能说明利益方是谁。目前值得关注的方向大致分为五类。</p>
+            <p><b>金融与支付灰产</b>是条目最密集的一块，包括刷单资金链、跑分平台、虚拟币洗兑与地下换汇。这类爆料往往牵涉多层账户，判断重点在于资金流向是否闭合。<b>隐私与数据交易</b>紧随其后，涵盖撞库数据包、快递面单倒卖、社交账号批量注册，条目多以交易截图与报价单形式出现。</p>
+            <p><b>社交平台诈骗</b>更贴近日常，维权群钓鱼、兼职引流、假客服回访都是高频类型，特点是话术模板化、迭代快。<b>平台规则漏洞</b>方向关注算法套利、虚假评价体系与流量作弊，需要一定行业背景才能读懂。<b>公共事件追踪</b>则把上述线索放回具体事件中，用时间线串联起因、发酵与处置结果。</p>
+            <p>每日爆料的价值不在于数量，而在于能否把一条孤立线索接进已有档案。查阅时建议先看可信度标注，再对照关联条目，最后决定是否值得长期跟进。</p>
+          </div>
+        </section>
+
+        <!-- 2. 精选内容推荐 -->
+        <section class="section" id="picks">
+          <div class="sec-head">
+            <h2>今日精选爆料条目</h2>
+            <span class="sub">12 月 3 日 · 9 条</span>
+          </div>
+          <div class="card-grid">
+
+            <article class="card">
+              <div class="cover">
+                <img src="https://picsum.photos/seed/anhei-shuadan21/400/300" width="400" height="300" alt="跨境刷单资金链档案封面" loading="lazy">
+                <span class="type-tag">金融黑产</span>
+              </div>
+              <div class="body">
+                <h3><a href="#deep">跨境刷单资金链：四层账户如何洗白</a></h3>
+                <p class="desc">从境外收款账户到境内二级卡，完整还原一条月流水过亿的刷单链路，附关键节点时间表与账户层级说明。</p>
+                <div class="tags"><span>资金流向</span><span>账户分层</span><span>跑分平台</span></div>
+                <div class="meta"><span class="hot">热度 9,842</span><span>可信度 A</span></div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="cover">
+                <img src="https://picsum.photos/seed/anhei-weiquan08/400/300" width="400" height="300" alt="维权群钓鱼事件档案封面" loading="lazy">
+                <span class="type-tag">社交诈骗</span>
+              </div>
+              <div class="body">
+                <h3><a href="#updates">维权群钓鱼：假律师如何收割二次损失</a></h3>
+                <p class="desc">受害者在维权群内被“代理律师”二次收费，梳理话术模板、收费名目与三个已确认的关联群组。</p>
+                <div class="tags"><span>话术模板</span><span>二次收费</span><span>群组追踪</span></div>
+                <div class="meta"><span class="hot">热度 7,416</span><span>可信度 B</span></div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="cover">
+                <img src="https://picsum.photos/seed/anhei-shuju33/400/300" width="400" height="300" alt="数据贩子交易场档案封面" loading="lazy">
+                <span class="type-tag">隐私泄露</span>
+              </div>
+              <div class="body">
+                <h3><a href="#channels">数据贩子交易场：报价单背后的分级逻辑</a></h3>
+                <p class="desc">同一份快递面单数据为何报价差十倍？拆解按新鲜度、字段完整度、地域覆盖率定价的三级体系。</p>
+                <div class="tags"><span>面单数据</span><span>定价分级</span><span>撞库包</span></div>
+                <div class="meta"><span class="hot">热度 6,903</span><span>可信度 B</span></div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="cover">
+                <img src="https://picsum.photos/seed/anhei-kaipin14/400/300" width="400" height="300" alt="开票中介灰产链档案封面" loading="lazy">
+                <span class="type-tag">税务灰产</span>
+              </div>
+              <div class="body">
+                <h3><a href="#deep">开票中介灰产链：空壳公司的注册流水线</a></h3>
+                <p class="desc">批量注册空壳公司、虚构业务合同、按点数开票，完整链条含注册地集中特征与三个典型话术。</p>
+                <div class="tags"><span>空壳公司</span><span>虚开发票</span><span>注册地特征</span></div>
+                <div class="meta"><span class="hot">热度 5,877</span><span>可信度 A</span></div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="cover">
+                <img src="https://picsum.photos/seed/anhei-jianzhi27/400/300" width="400" height="300" alt="兼职引流矩阵档案封面" loading="lazy">
+                <span class="type-tag">引流灰产</span>
+              </div>
+              <div class="body">
+                <h3><a href="#updates">兼职引流矩阵：短视频评论区的话术分发</a></h3>
+                <p class="desc">同一套“日结三百”话术在多个平台同步投放，追踪账号注册规律与转化路径的三个跳转节点。</p>
+                <div class="tags"><span>评论引流</span><span>账号矩阵</span><span>转化路径</span></div>
+                <div class="meta"><span class="hot">热度 5,204</span><span>可信度 B</span></div>
+              </div>
+            </article>
+
+            <article class="card">
+              <div class="cover">
+                <img src="https://picsum.photos/seed/anhei-pingjia19/400/300" width="400" height="300" alt="虚假评价体系档案封面" loading="lazy">
+                <span class="type-tag">平台规则</span>
+              </div>
+              <div class="body">
+                <h3><a href="#channels">虚假评价体系：刷手等级与佣金对照表</a></h3>
+                <p class="desc">从新手刷手到“养号工作室”，不同账号权重对应不同佣金，附平台风控识别节点的应对方式。</p>
+                <div class="tags"><span>账号权重</span><span>佣金体系</span><span>风控识别</span></div>
+                <div class="meta"><span class="hot">热度 4,918</span><span>可信度 B</span></div>
+              </div>
+            </article>
+
+          </div>
+        </section>
+
+        <!-- 3. 最新更新 -->
+        <section class="section" id="updates">
+          <div class="sec-head">
+            <h2>最新更新与追踪动态</h2>
+            <span class="sub">按时间倒序</span>
+          </div>
+          <div class="update-list">
+            <div class="update-item">
+              <span class="no">01</span>
+              <div class="info"><strong><a href="#picks">「跨境刷单资金链」新增第 4 层账户截图</a></strong><p>12-03 08:30 · 档案由待核实转为可信度 A</p></div>
+            </div>
+            <div class="update-item">
+              <span class="no">02</span>
+              <div class="info"><strong><a href="#picks">「维权群钓鱼」第三个关联群组被定位</a></strong><p>12-03 07:52 · 群主身份线索已提交待交叉验证</p></div>
+            </div>
+            <div class="update-item">
+              <span class="no">03</span>
+              <div class="info"><strong><a href="#deep">「开票中介」注册地集中特征补充</a></strong><p>12-02 22:10 · 新增两处园区地址与时间分布</p></div>
+            </div>
+            <div class="update-item">
+              <span class="no">04</span>
+              <div class="info"><strong><a href="#channels">「数据贩子交易场」报价单更新至第 7 版</a></strong><p>12-02 19:35 · 新增地域覆盖率字段说明</p></div>
+            </div>
+            <div class="update-item">
+              <span class="no">05</span>
+              <div class="info"><strong><a href="#news">「兼职引流矩阵」跨平台账号对照完成</a></strong><p>12-02 16:20 · 确认 46 个账号属同一批次注册</p></div>
+            </div>
+            <div class="update-item">
+              <span class="no">06</span>
+              <div class="info"><strong><a href="#picks">「虚假评价体系」佣金对照表补全</a></strong><p>12-02 14:05 · 新增养号周期与权重衰减数据</p></div>
+            </div>
+            <div class="update-item">
+              <span class="no">07</span>
+              <div class="info"><strong><a href="#news">「假客服回访」话术模板第 5 代流出</a></strong><p>12-02 11:48 · 与上一代差异集中在退款环节</p></div>
+            </div>
+            <div class="update-item">
+              <span class="no">08</span>
+              <div class="info"><strong><a href="#deep">「跑分平台」结算周期规律整理</a></strong><p>12-01 21:30 · 疑似与境外时区保持同步</p></div>
+            </div>
+            <div class="update-item">
+              <span class="no">09</span>
+              <div class="info"><strong><a href="#channels">「算法套利」账号批量封禁事件归档</a></strong><p>12-01 17:12 · 封禁批次与规则更新时点吻合</p></div>
+            </div>
+            <div class="update-item">
+              <span class="no">10</span>
+              <div class="info"><strong><a href="#news">「快递面单倒卖」中间商层级梳理</a></strong><p>12-01 10:40 · 确认三层转手与两次加价</p></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 4. 分类入口 -->
+        <section class="section" id="channels">
+          <div class="sec-head">
+            <h2>按类型查阅档案</h2>
+            <span class="sub">8 个分类</span>
+          </div>
+          <div class="cat-grid">
+            <a class="cat" href="#picks"><strong>金融黑产</strong><span>刷单、跑分、洗兑与地下换汇</span><em>742 条</em></a>
+            <a class="cat" href="#picks"><strong>隐私泄露</strong><span>面单数据、撞库包、账号倒卖</span><em>618 条</em></a>
+            <a class="cat" href="#picks"><strong>社交诈骗</strong><span>钓鱼群、假客服、兼职引流</span><em>903 条</em></a>
+            <a class="cat" href="#picks"><strong>平台规则</strong><span>刷评、算法套利、流量作弊</span><em>487 条</em></a>
+            <a class="cat" href="#deep"><strong>税务灰产</strong><span>空壳公司、虚开发票、返税套利</span><em>264 条</em></a>
+            <a class="cat" href="#deep"><strong>账号交易</strong><span>养号工作室、实名资源、解封服务</span><em>355 条</em></a>
+            <a class="cat" href="#news"><strong>事件追踪</strong><span>公共事件时间线与处置结果</span><em>412 条</em></a>
+            <a class="cat" href="#guide"><strong>核实方法</strong><span>来源比对、交叉验证、可信度分级</span><em>198 条</em></a>
+          </div>
+        </section>
+
+        <!-- 5. 深度解析 -->
+        <section class="section" id="deep">
+          <div class="sec-head">
+            <h2>深度解析：爆料条目的可信度与类型差异</h2>
+            <span class="sub">约 480 字</span>
+          </div>
+          <div class="panel deep">
+            <h3>三类常见条目，判断方式完全不同</h3>
+            <p>第一类是<b>链条型爆料</b>，例如跨境刷单资金链、开票中介灰产链。这类条目自带上游下游关系，判断重点是环节是否闭合：钱从哪来、经过谁、最后落到哪里。只要中间有一环只能靠推测，可信度就应下调一档。</p>
+            <p>第二类是<b>话术型爆料</b>，如维权群钓鱼、假客服回访。它呈现的是可复制的沟通模板，判断重点变成版本迭代与覆盖范围：同一套话术出现在多少个群、更新频率多快、有没有受害者交叉描述。话术型条目更新极快，三个月前的模板往往已失效。</p>
+            <p>第三类是<b>资源型爆料</b>，包括面单数据、撞库包与账号资源。这类条目通常带报价单，判断重点是字段完整度与新鲜度，而不是数量。一万条三个月前的数据，价值往往低于两千条当周数据。</p>
+
+            <h3>可信度分级的三条硬标准</h3>
+            <ul>
+              <li><b>可核对的原始材料：</b>截图、报价单、聊天记录需能对应到具体时间与账号，模糊转述一律降级。</li>
+              <li><b>至少两个独立来源：</b>同一说法来自互不相关的投稿者，才可标注 A 级；单一来源最高 B 级。</li>
+              <li><b>与既有档案不冲突：</b>若与已归档条目的时间线矛盾，需先解释矛盾点，否则保持待核实状态。</li>
+            </ul>
+
+            <h3>为什么同一条爆料会有两种结论</h3>
+            <p>差异通常来自观察位置。站在受害者视角，看到的是损失金额与话术细节；站在行业视角，看到的是分工结构与利润分配。两者并不矛盾，但会让人误以为在说两件事。查阅时先确认条目采用的是哪种视角，再决定它能否支撑你的判断。</p>
+            <p>另一个常见分歧是时间口径。有的条目按“首次出现”记录，有的按“集中爆发”记录，同一事件可能相差数月。档案中每条都标注了口径，比较前先对齐，否则容易得出错误结论。</p>
+          </div>
+        </section>
+
+        <!-- 6. 体验指南 -->
+        <section class="section" id="guide">
+          <div class="sec-head">
+            <h2>查阅路径：从哪条开始看</h2>
+            <span class="sub">4 步判断法</span>
+          </div>
+          <div class="steps">
+            <div class="step">
+              <strong>先锁定一个方向</strong>
+              <p>初次接触建议从社交诈骗或隐私泄露入手，条目短、术语少、与日常经验接近，读十條就能建立基本语感。</p>
+            </div>
+            <div class="step">
+              <strong>看可信度再看内容</strong>
+              <p>A 级优先，B 级当作线索参考，待核实条目只用于扩展思路，不据此下结论。标注位置在每张卡片右下角。</p>
+            </div>
+            <div class="step">
+              <strong>对照关联条目</strong>
+              <p>同一条链路上的上下游条目往往分散在不同分类，用标签词串联阅读，比单看一条更能看清结构。</p>
+            </div>
+            <div class="step">
+              <strong>记录时间口径</strong>
+              <p>比较两个条目之前先看记录时间与口径，首次出现与集中爆发相差数月很常见，错位比较会得出相反结论。</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- 7. FAQ -->
+        <section class="section" id="faq">
+          <div class="sec-head">
+            <h2>常见问答</h2>
+            <span class="sub">6 个高频问题</span>
+          </div>
+          <div class="faq">
+            <details open>
+              <summary>暗黑爆料类条目一般多久更新一次？</summary>
+              <div class="ans">链条型条目更新较慢，通常一周到一个月补充一次节点；话术型条目更新最快，两三天就可能出现新版本；资源型条目以报价单版本号计，常见一周一版。档案页会在条目顶部标注最近更新日期。</div>
+            </details>
+            <details>
+              <summary>可信度 A 和 B 到底差在哪里？</summary>
+              <div class="ans">A 级要求至少两个互不相关的来源，且能对应到具体原始材料；B 级通常是单一来源或材料存在缺环。差别不在内容长短，而在能否被独立核对。待核实条目不属于这两级。</div>
+            </details>
+            <details>
+              <summary>第一次看，从哪个条目开始比较好？</summary>
+              <div class="ans">建议从「维权群钓鱼」或「兼职引流矩阵」开始。这两类贴近日常场景，术语少，读完能快速理解爆料档案的记录方式，再去看资金链类条目会顺畅很多。</div>
+            </details>
+            <details>
+              <summary>刷单资金链和跑分平台有什么区别？</summary>
+              <div class="ans">刷单资金链侧重虚构交易制造流水，核心是交易真实性；跑分平台侧重用大量个人账户分散转移资金，核心是账户调度。两者常被同一条链路串联，但判断维度不同，不要混为一谈。</div>
+            </details>
+            <details>
+              <summary>面单数据报价为什么差距这么大？</summary>
+              <div class="ans">主要看三点：数据新鲜度、字段完整度、地域覆盖率。当周数据与三个月前数据价差可达数倍，含手机号与地址的完整字段又比仅含姓名高出不少，地域集中在一二线城市的报价同样更高。</div>
+            </details>
+            <details>
+              <summary>话术型爆料过一段时间还能参考吗？</summary>
+              <div class="ans">能参考结构，但不能照搬细节。话术模板迭代很快，退款环节、收费名目、引导话术常在两三个月内更换。建议看它归纳的套路框架，具体措辞以最新版本为准。</div>
+            </details>
+          </div>
+        </section>
+
+        <!-- 8. 用户评论 -->
+        <section class="section" id="comments">
+          <div class="sec-head">
+            <h2>社区评论</h2>
+            <span class="sub">16 条 · 按热度</span>
+          </div>
+          <div class="comments">
+            <div class="comment"><div class="who"><span class="avatar" style="background:#c4342a">夜</span><strong>夜航船客</strong><time>12-03</time></div><p>跨境刷单那条的四层账户图终于看懂了，之前一直卡在二级卡和跑分账户的关系上。</p></div>
+            <div class="comment"><div class="who"><span class="avatar" style="background:#2a6d77">灰</span><strong>灰度观察</strong><time>12-03</time></div><p>维权群钓鱼我也遇到过，对方开口就要八百代理费，话术和档案里几乎一模一样。</p></div>
+            <div class="comment"><div class="who"><span class="avatar" style="background:#8f6a1c">旧</span><strong>旧报纸</strong><time>12-03</time></div><p>面单数据那篇的定价分级讲得细，新鲜度权重最高这点之前没意识到。</p></div>
+            <div class="comment"><div class="who"><span class="avatar" style="background:#3d5a80">冷</span><strong>冷板凳</strong><time>12-02</time></div><p>可信度分级标准算是比较克制了，至少没把单一来源吹成实锤。</p></div>
+            <div class="comment"><div class="who"><span class="avatar" style="background:#7a3b8f">南</span><strong>南墙不撞</strong><time>12-02</time></div><p>开票中介那篇提到的园区地址，我查了下确实注册密度异常，值得继续跟。</p></div>
+            <div class="comment"><div class="who"><span class="avatar" style="background:#2f6b4f">十</span><strong>十二点睡</strong><time>12-02</time></div><p>兼职引流矩阵的账号对照做得挺费功夫，46 个账号同批次注册这个结论有意思。</p></div>
+            <div class="comment"><div class="who"><span class="avatar" style="background:#8a4b2a">路</span><strong>路口修车</strong><time>12-02</time></div><p>虚假评价那篇佣金表有点旧了，现在养号周期普遍更长，权重衰减也更快。</p></div>
+            <div class="comment"><div class="who"><span class="avatar" style="background:#3f5f8a">深</span><strong>深水区</strong><time>12-01</time></div><p>话术型条目更新确实快，三个月前的假客服模板现在完全对不上。</p></div>
+            <div class="comment"><div class="who"><span class="avatar" style="background:#6b5b2f">慢</span><strong>慢半拍</strong><time>12-01</time></div><p>希望多补一些事件追踪类的完整时间线，单条爆料看着还是零散。</p></div>
+            <div class="comment"><div class="who"><span class="avatar" style="background:#4a3b7a">纸</span><strong>纸飞机</strong><time>12-01</time></div><p>跑分平台结算周期和境外时区同步这个观察，之前没人提过，挺有价值。</p></div>
+            <div class="comment"><div class="who"><span class="avatar" style="background:#8f3b3b">三</span><strong>三点半</strong><time>11-30</time></div><p>算法套利那批封禁归档很及时，和平台规则更新时点基本吻合。</p></div>
+            <div class="comment"><div class="who"><span class="avatar" style="background:#2a7a6a">桥</span><strong>桥下钓鱼</strong><time>11-30</time></div><p>数据贩子报价单第七版比之前清楚多了，字段完整度终于单独列出来。</p></div>
+            <div class="comment"><div class="who"><span class="avatar" style="background:#7a5a2a">长</span><strong>长夜漫谈</strong><time>11-30</time></div><p>不太认同把所有刷单都归到金融黑产，有些只是商户自己刷销量，量级差很多。</p></div>
+            <div class="comment"><div class="who"><span class="avatar" style="background:#3b5a7a">有</span><strong>有点意思</strong><time>11-29</time></div><p>快递面单三层转手两次加价这个结构，和之前看到的中间商说法能对上。</p></div>
+            <div class="comment"><div class="who"><span class="avatar" style="background:#6a3b5a">空</span><strong>空山新雨</strong><time>11-29</time></div><p>FAQ 里刷单和跑分的区别讲得清楚，这两个我确实一直分不清。</p></div>
+            <div class="comment"><div class="who"><span class="avatar" style="background:#4a6a3a">老</span><strong>老陈醋</strong><time>11-29</time></div><p>整体节奏还行，就是深度解析可以再多点具体案例，纯方法论述稍微干。</p></div>
+          </div>
+        </section>
+
+        <!-- 9. 相关资讯 -->
+        <section class="section" id="news">
+          <div class="sec-head">
+            <h2>相关资讯</h2>
+            <span class="sub">6 条</span>
+          </div>
+          <div class="news-list">
+            <article class="news">
+              <img class="pic" src="https://picsum.photos/seed/anhei-zixun01/600/400" width="120" height="80" alt="跨境刷单资金链档案更新资讯配图" loading="lazy">
+              <div>
+                <span class="date">2026-12-03</span>
+                <h3><a href="#picks">跨境刷单资金链档案升级为 A 级</a></h3>
+                <p>新增第 4 层账户材料后，两个独立来源完成交叉验证，条目可信度由 B 级上调。</p>
+              </div>
+            </article>
+            <article class="news">
+              <img class="pic" src="https://picsum.photos/seed/anhei-zixun02/600/400" width="120" height="80" alt="假客服话术第五代流出资讯配图" loading="lazy">
+              <div>
+                <span class="date">2026-12-02</span>
+                <h3><a href="#updates">假客服回访话术迭代至第五代</a></h3>
+                <p>与上一代相比，主要变化集中在退款环节的引导顺序，收费名目减少但单笔金额上升。</p>
+              </div>
+            </article>
+            <article class="news">
+              <img class="pic" src="https://picsum.photos/seed/anhei-zixun03/600/400" width="120" height="80" alt="兼职引流账号矩阵对照资讯配图" loading="lazy">
+              <div>
+                <span class="date">2026-12-02</span>
+                <h3><a href="#channels">兼职引流矩阵 46 个账号完成对照</a></h3>
+                <p>注册时间集中在三个批次，昵称命名规则一致，判定为同一操作方维护。</p>
+              </div>
+            </article>
+            <article class="news">
+              <img class="pic" src="https://picsum.photos/seed/anhei-zixun04/600/400" width="120" height="80" alt="算法套利账号批量封禁资讯配图" loading="lazy">
+              <div>
+                <span class="date">2026-12-01</span>
+                <h3><a href="#deep">算法套利账号批量封禁事件归档</a></h3>
+                <p>封禁批次与平台规则更新时点吻合，涉及账号多为近三个月新注册的高活跃号。</p>
+              </div>
+            </article>
+            <article class="news">
+              <img class="pic" src="https://picsum.photos/seed/anhei-zixun05/600/400" width="120" height="80" alt="快递面单中间商层级资讯配图" loading="lazy">
+              <div>
+                <span class="date">2026-11-30</span>
+                <h3><a href="#deep">快递面单倒卖确认三层转手结构</a></h3>
+                <p>从网点到一级商再到终端买家，中间经历两次加价，单条数据价格翻约三倍。</p>
+              </div>
+            </article>
+            <article class="news">
+              <img class="pic" src="https://picsum.photos/seed/anhei-zixun06/600/400" width="120" height="80" alt="开票中介注册地聚集资讯配图" loading="lazy">
+              <div>
+                <span class="date">2026-11-29</span>
+                <h3><a href="#picks">开票中介注册地现集中特征</a></h3>
+                <p>两处园区地址在半年内注册企业数量异常，业务范围高度雷同，已列入持续追踪。</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- 10. 相关推荐 -->
+        <section class="section" id="related">
+          <div class="sec-head">
+            <h2>延伸阅读方向</h2>
+            <span class="sub">8 个索引</span>
+          </div>
+          <div class="rec-tags">
+            <a href="#deep">跑分平台结算周期</a>
+            <a href="#deep">空壳公司注册地特征</a>
+            <a href="#channels">养号工作室运作方式</a>
+            <a href="#channels">撞库数据包字段说明</a>
+            <a href="#news">维权群二次收费套路</a>
+            <a href="#guide">来源交叉验证方法</a>
+            <a href="#news">平台风控识别节点</a>
+            <a href="#picks">地下换汇报价结构</a>
+          </div>
+        </section>
+
+        <!-- 11. 补充：榜单 + 时间线 -->
+        <section class="section" id="rank">
+          <div class="sec-head">
+            <h2>本周追踪热度榜</h2>
+            <span class="sub">按跟进人数</span>
+          </div>
+          <div class="panel">
+            <div class="rank-list">
+              <div class="rank"><span class="idx">1</span><div class="txt"><strong>跨境刷单资金链</strong><span>金融黑产 · 可信度 A</span></div><span class="score">9,842</span></div>
+              <div class="rank"><span class="idx">2</span><div class="txt"><strong>维权群钓鱼事件</strong><span>社交诈骗 · 追踪中</span></div><span class="score">7,416</span></div>
+              <div class="rank"><span class="idx">3</span><div class="txt"><strong>数据贩子交易场</strong><span>隐私泄露 · 可信度 B</span></div><span class="score">6,903</span></div>
+              <div class="rank"><span class="idx">4</span><div class="txt"><strong>开票中介灰产链</strong><span>税务灰产 · 可信度 A</span></div><span class="score">5,877</span></div>
+              <div class="rank"><span class="idx">5</span><div class="txt"><strong>兼职引流矩阵</strong><span>引流灰产 · 可信度 B</span></div><span class="score">5,204</span></div>
+              <div class="rank"><span class="idx">6</span><div class="txt"><strong>虚假评价体系</strong><span>平台规则 · 可信度 B</span></div><span class="score">4,918</span></div>
+              <div class="rank"><span class="idx">7</span><div class="txt"><strong>假客服回访话术</strong><span>社交诈骗 · 可信度 B</span></div><span class="score">4,355</span></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="timeline">
+          <div class="sec-head">
+            <h2>近三日档案时间线</h2>
+            <span class="sub">关键节点</span>
+          </div>
+          <div class="panel">
+            <div class="timeline">
+              <div class="tl-item"><time>12-03 08:30</time><strong>跨境刷单资金链升级 A 级</strong><p>第 4 层账户材料补入，双来源交叉验证通过。</p></div>
+              <div class="tl-item"><time>12-03 07:52</time><strong>维权群钓鱼第三个关联群组定位</strong><p>群主身份线索提交，等待与已有档案比对。</p></div>
+              <div class="tl-item"><time>12-02 22:10</time><strong>开票中介注册地特征补充</strong><p>新增两处园区地址，时间分布集中在半年内。</p></div>
+              <div class="tl-item"><time>12-02 16:20</time><strong>兼职引流账号对照完成</strong><p>46 个账号判定同批次注册，命名规则一致。</p></div>
+              <div class="tl-item"><time>12-01 17:12</time><strong>算法套利封禁批次归档</strong><p>封禁时点与平台规则更新基本吻合。</p></div>
+            </div>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- 侧栏 -->
+      <aside class="side-col" aria-label="辅助信息">
+        <div class="side-card">
+          <h3>频道索引</h3>
+          <div class="side-channels">
+            <a href="#overview">领域概览 <span>总览</span></a>
+            <a href="#picks">精选爆料 <span>9 条</span></a>
+            <a href="#updates">最新更新 <span>10 条</span></a>
+            <a href="#channels">分类频道 <span>8 类</span></a>
+            <a href="#deep">深度解析 <span>480 字</span></a>
+            <a href="#guide">查阅指南 <span>4 步</span></a>
+            <a href="#faq">常见问答 <span>6 问</span></a>
+            <a href="#comments">社区评论 <span>16 条</span></a>
+            <a href="#news">相关资讯 <span>6 条</span></a>
+            <a href="#rank">热度榜 <span>7 条</span></a>
+            <a href="#timeline">时间线 <span>5 节点</span></a>
+            <a href="#related">延伸阅读 <span>8 项</span></a>
+          </div>
+        </div>
+
+        <div class="side-card">
+          <h3>今日热读条目</h3>
+          <div class="side-hot">
+            <a href="#picks"><i>01</i>跨境刷单资金链：四层账户洗白路径</a>
+            <a href="#updates"><i>02</i>维权群钓鱼：假律师二次收割</a>
+            <a href="#picks"><i>03</i>数据贩子报价单的三级定价</a>
+            <a href="#deep"><i>04</i>空壳公司注册流水线拆解</a>
+            <a href="#news"><i>05</i>假客服话术第五代变化点</a>
+          </div>
+        </div>
+
+        <div class="side-card">
+          <h3>可信度说明</h3>
+          <p class="side-note"><b>A 级：</b>两个以上独立来源，可对应原始材料。<br><b>B 级：</b>单一来源或材料存在缺环。<br><b>待核实：</b>线索未完成交叉验证，仅作方向参考。</p>
+        </div>
+      </aside>
+
+    </div>
+  </div>
+</main>
+
+<!-- 页尾 -->
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <a class="logo" href="#top">
+          <span class="mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="M12 2.6 4.2 6v5.4c0 4.7 3.2 8.3 7.8 10 4.6-1.7 7.8-5.3 7.8-10V6L12 2.6Z" stroke="#ffd9c9" stroke-width="1.4" stroke-linejoin="round"/>
+              <path d="M12 7.4v4.4M12 14.9v.2" stroke="#ffd9c9" stroke-width="1.6" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <span class="name">51暗黑网<em>每日爆料</em></span>
+        </a>
+        <p>每日整理网络灰产、黑产与行业内幕的爆料档案，标注来源可信度与时间线，供关注网络内幕的读者查阅与比对。</p>
+      </div>
+      <div class="foot-col">
+        <h4>档案频道</h4>
+        <a href="#picks">金融黑产</a>
+        <a href="#picks">隐私泄露</a>
+        <a href="#picks">社交诈骗</a>
+        <a href="#deep">税务灰产</a>
+      </div>
+      <div class="foot-col">
+        <h4>查阅支持</h4>
+        <a href="#guide">查阅路径</a>
+        <a href="#faq">常见问答</a>
+        <a href="#deep">可信度分级</a>
+        <a href="#related">延伸阅读</a>
+      </div>
+      <div class="foot-col">
+        <h4>社区</h4>
+        <a href="#comments">用户评论</a>
+        <a href="#rank">热度榜</a>
+        <a href="#timeline">档案时间线</a>
+        <a href="#news">相关资讯</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span class="disc">本站条目为公开信息整理与示例档案，不构成任何法律意见或行为指引；涉及具体主体时请以官方通报为准。</span>
+      <span>© 2026 51暗黑网每日爆料 · 内容整理与社区维护</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var input = document.getElementById('siteSearch');
+  var hint = document.getElementById('searchHint');
+  if(!input || !hint) return;
+
+  var scope = document.querySelector('main');
+  var sections = Array.prototype.slice.call(scope.querySelectorAll('.section'));
+  var items = Array.prototype.slice.call(scope.querySelectorAll('.card, .update-item, .cat, .comment, .news, .rank, .tl-item, .step, .faq details, .rec-tags a'));
+
+  function clearMarks(){
+    sections.forEach(function(s){ s.classList.remove('is-hidden'); });
+    items.forEach(function(i){ i.classList.remove('is-hidden'); });
+  }
+
+  function run(){
+    var q = input.value.trim().toLowerCase();
+    clearMarks();
+    if(!q){
+      hint.className = 'search-hint';
+      hint.textContent = '';
+      return;
+    }
+    var total = 0;
+    sections.forEach(function(sec){
+      var matched = 0;
+      var entryItems = Array.prototype.slice.call(sec.querySelectorAll('.card, .update-item, .cat, .comment, .news, .rank, .tl-item, .step, .faq details, .rec-tags a'));
+      if(entryItems.length){
+        entryItems.forEach(function(it){
+          if(it.textContent.toLowerCase().indexOf(q) > -1){
+            it.classList.remove('is-hidden');
+            matched++;
+          } else {
+            it.classList.add('is-hidden');
+          }
+        });
+        if(matched === 0){
+          sec.classList.add('is-hidden');
+        } else {
+          total += matched;
+        }
+      } else {
+        if(sec.textContent.toLowerCase().indexOf(q) > -1){
+          total += 1;
+        } else {
+          sec.classList.add('is-hidden');
+        }
+      }
+    });
+
+    if(total === 0){
+      hint.className = 'search-hint show empty';
+      hint.textContent = '未找到与「' + input.value.trim() + '」匹配的档案条目，试试「刷单」「面单」「钓鱼」「开票」等具体关键词。';
+    } else {
+      hint.className = 'search-hint show';
+      hint.textContent = '共找到 ' + total + ' 个与「' + input.value.trim() + '」相关的条目，已隐藏其他内容。';
+    }
+  }
+
+  var timer = null;
+  input.addEventListener('input', function(){
+    clearTimeout(timer);
+    timer = setTimeout(run, 160);
+  });
+  input.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      input.value = '';
+      run();
+      input.blur();
+    }
+  });
+})();
+</script>
+</body>
+  </html>
